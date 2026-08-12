@@ -18,6 +18,3 @@ You can then use the Streamlit application to query the index and get responses 
 - Streamlit for the web application interface(for now)
 - Langchain for retrieval and question-answering
 
-### Note
-This project is specifically designed to assist with queries related to the Turkish Penal Code.
-
