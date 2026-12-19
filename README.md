@@ -4,7 +4,6 @@
 
 This project is a Python-based application designed to assist legal professionals by providing precise information about documents. 
 It uses RAG(Retrieval Augmented Generation) Technique to generate embeddings for documents and store them in a Pinecone index. 
-The application then uses these embeddings to retrieve relevant documents based on user queries.  
 
 ### Usage
 To use this application, you need to have the necessary API keys for Pinecone and OpenAI. 
